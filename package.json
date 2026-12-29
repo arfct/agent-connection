@@ -1,6 +1,6 @@
 {
   "name": "@arfct/agent-connection",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "How a person connects an agent host (Claude, ChatGPT, Gemini, Cursor, VS Code, Muse, anything else) to a product: the host table, the per-host setup snippets, a markdown guide, a ChatGPT submission builder, and web components that render them.",
   "license": "MIT",
   "type": "module",
